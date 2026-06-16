@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-zap-bg text-zap-text font-body;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography utilities */
+@layer components {
+  h1 {
+    @apply font-display text-h1 font-bold;
+  }
+
+  h2 {
+    @apply font-display text-h2 font-bold;
+  }
+
+  h3 {
+    @apply font-display text-h3 font-semibold;
+  }
+
+  p {
+    @apply text-body;
+  }
+
+  .text-secondary {
+    @apply text-zap-text-secondary;
+  }
+
+  .text-faint {
+    @apply text-zap-text-faint;
+  }
+
+  /* Button utility */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 bg-zap-action hover:bg-zap-action/90 text-white font-semibold rounded-full transition-all duration-200 shadow-zap hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 bg-zap-surface hover:bg-zap-surface/80 text-zap-text font-semibold rounded-full transition-all duration-200 border border-zap-divider;
+  }
+
+  /* Card utility */
+  .card {
+    @apply bg-zap-surface rounded-2xl p-8 shadow-zap hover:shadow-lg transition-shadow duration-200;
+  }
+
+  /* Section padding */
+  .section {
+    @apply px-6 py-20 md:px-12 md:py-32;
+  }
+
+  .section-sm {
+    @apply px-6 py-12 md:px-12 md:py-20;
+  }
+
+  /* Badge utility */
+  .badge {
+    @apply inline-block px-3 py-1 bg-zap-trust/10 text-zap-trust rounded-full text-xs font-medium;
+  }
+
+  /* Divider */
+  .divider {
+    @apply border-t border-zap-divider;
+  }
+}
