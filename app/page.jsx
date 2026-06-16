@@ -4,7 +4,7 @@ import React from 'react';
 import { MessageCircle, Star, Users, MapPin } from 'lucide-react';
 
 export default function Home() {
-  const whatsappLink = 'https://wa.me/+6594767594';
+  const whatsappLink = 'https://wa.me/+6578758528';
 
   const testimonials = [
     {
