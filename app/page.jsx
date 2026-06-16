@@ -34,11 +34,6 @@ export default function Home() {
         <div className="text-2xl font-display font-bold text-zap-text">
           zap<span className="text-zap-action">wellness</span>
         </div>
-        <div className="hidden md:flex items-center gap-8">
-          <a href="#" className="text-zap-text-secondary hover:text-zap-text text-sm font-medium">For Studios</a>
-          <a href="#" className="text-zap-text-secondary hover:text-zap-text text-sm font-medium">For Therapists</a>
-          <a href="#" className="text-zap-text-secondary hover:text-zap-text text-sm font-medium">More</a>
-        </div>
         <div className="flex items-center gap-3">
           <button className="px-5 py-2 border-2 border-zap-action text-zap-action rounded-full font-semibold hover:bg-zap-action/5 transition text-sm">
             Join Studio
