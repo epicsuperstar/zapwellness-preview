@@ -34,14 +34,9 @@ export default function Home() {
         <div className="text-2xl font-display font-bold text-zap-text">
           zap<span className="text-zap-action">wellness</span>
         </div>
-        <div className="flex items-center gap-3">
-          <button className="px-5 py-2 border-2 border-zap-action text-zap-action rounded-full font-semibold hover:bg-zap-action/5 transition text-sm">
-            Join Studio
-          </button>
-          <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="px-5 py-2 bg-zap-action text-white rounded-full font-semibold hover:bg-zap-action/90 transition text-sm">
-            Get Started
-          </a>
-        </div>
+        <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="px-5 py-2 bg-zap-action text-white rounded-full font-semibold hover:bg-zap-action/90 transition text-sm">
+          Get Started
+        </a>
       </nav>
 
       {/* Hero Section */}
